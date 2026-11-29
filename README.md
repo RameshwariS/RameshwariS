@@ -69,9 +69,12 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-12-2ea44f?style=flat-square&logo=github&logoColor=white" alt="12 merged PRs">
-  <img src="https://img.shields.io/badge/Orgs-meshery--extensions%20%C2%B7%20meshery%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery-extensions, meshery, layer5io">
+  <img src="https://img.shields.io/badge/Merged%20PRs-13-2ea44f?style=flat-square&logo=github&logoColor=white" alt="13 merged PRs">
+  <img src="https://img.shields.io/badge/Orgs-meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery, meshery-extensions, layer5io">
 </p>
+
+**meshery/meshsync**
+- [#627](https://github.com/meshery/meshsync/pull/627) Add a `Discoverer` interface, with Kubernetes as the first adapter.
 
 **meshery-extensions/mesheryctl-axi**
 - [#90](https://github.com/meshery-extensions/mesheryctl-axi/pull/90) Require HTTPS for non-loopback endpoints before sending auth cookies.
@@ -99,7 +102,6 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 **In review**
 - [meshery/schemas#1407](https://github.com/meshery/schemas/pull/1407) feat(discovered_resource): add platform-agnostic DiscoveredResource construct (v1beta3)
-- [meshery/meshsync#627](https://github.com/meshery/meshsync/pull/627) Add a `Discoverer` interface, with Kubernetes as the first adapter.
 - [meshery/schemas#1375](https://github.com/meshery/schemas/pull/1375) Migrate model/component nested refs to camelCase wire format (v1beta2/v1beta3).
 
 <sub>Updated automatically every day from GitHub.</sub>
