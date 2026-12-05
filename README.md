@@ -104,6 +104,9 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 **meshery/meshery.io**
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
+**In review**
+- [meshery/meshkit#1228](https://github.com/meshery/meshkit/pull/1228) [Registry] Adapt to camelCase v1beta2 model in component definitions
+
 <sub>Updated automatically every day from GitHub.</sub>
 <!-- OSS:END -->
 
