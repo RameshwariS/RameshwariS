@@ -69,11 +69,12 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-15-2ea44f?style=flat-square&logo=github&logoColor=white" alt="15 merged PRs">
+  <img src="https://img.shields.io/badge/Merged%20PRs-16-2ea44f?style=flat-square&logo=github&logoColor=white" alt="16 merged PRs">
   <img src="https://img.shields.io/badge/Orgs-meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery, meshery-extensions, layer5io">
 </p>
 
 **meshery/schemas**
+- [#1455](https://github.com/meshery/schemas/pull/1455) fix(models): make model ID independent of schema version
 - [#1375](https://github.com/meshery/schemas/pull/1375) Migrate model/component nested refs to camelCase wire format (v1beta2/v1beta3).
 - [#1407](https://github.com/meshery/schemas/pull/1407) feat(schemas): add v1beta3 discovered_resource envelope construct
 
