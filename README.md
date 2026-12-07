@@ -69,9 +69,12 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-16-2ea44f?style=flat-square&logo=github&logoColor=white" alt="16 merged PRs">
-  <img src="https://img.shields.io/badge/Orgs-meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery, meshery-extensions, layer5io">
+  <img src="https://img.shields.io/badge/Merged%20PRs-17-2ea44f?style=flat-square&logo=github&logoColor=white" alt="17 merged PRs">
+  <img src="https://img.shields.io/badge/Orgs-Aditya2375%20%C2%B7%20meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: Aditya2375, meshery, meshery-extensions, layer5io">
 </p>
+
+**Aditya2375/vigil**
+- [#1](https://github.com/Aditya2375/vigil/pull/1) Tui improvements
 
 **meshery/schemas**
 - [#1455](https://github.com/meshery/schemas/pull/1455) fix(models): make model ID independent of schema version
@@ -106,7 +109,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
-- [meshery/meshkit#1228](https://github.com/meshery/meshkit/pull/1228) [Registry] Adapt to camelCase v1beta2 model in component definitions
+- [kagent-dev/kagent#3897](https://github.com/kagent-dev/kagent/pull/3897) feat(ui): queue messages during agent responses
 
 <sub>Updated automatically every day from GitHub.</sub>
 <!-- OSS:END -->
