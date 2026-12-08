@@ -109,6 +109,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
+- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix: keep load-test stream open until every target and context completes
 - [kagent-dev/kagent#3897](https://github.com/kagent-dev/kagent/pull/3897) feat(ui): queue messages during agent responses
 
 <sub>Updated automatically every day from GitHub.</sub>
