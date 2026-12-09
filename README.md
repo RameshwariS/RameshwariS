@@ -69,9 +69,12 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-17-2ea44f?style=flat-square&logo=github&logoColor=white" alt="17 merged PRs">
-  <img src="https://img.shields.io/badge/Orgs-Aditya2375%20%C2%B7%20meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: Aditya2375, meshery, meshery-extensions, layer5io">
+  <img src="https://img.shields.io/badge/Merged%20PRs-18-2ea44f?style=flat-square&logo=github&logoColor=white" alt="18 merged PRs">
+  <img src="https://img.shields.io/badge/Orgs-kagent--dev%20%C2%B7%20Aditya2375%20%C2%B7%20meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: kagent-dev, Aditya2375, meshery, meshery-extensions, layer5io">
 </p>
+
+**kagent-dev/kagent**
+- [#3897](https://github.com/kagent-dev/kagent/pull/3897) feat(ui): queue messages during agent responses
 
 **Aditya2375/vigil**
 - [#1](https://github.com/Aditya2375/vigil/pull/1) Tui improvements
@@ -109,8 +112,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
-- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix: keep load-test stream open until every target and context completes
-- [kagent-dev/kagent#3897](https://github.com/kagent-dev/kagent/pull/3897) feat(ui): queue messages during agent responses
+- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix(ui): keep load-test stream alive until terminal completion event
 
 <sub>Updated automatically every day from GitHub.</sub>
 <!-- OSS:END -->
