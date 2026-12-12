@@ -112,6 +112,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
+- [meshery/meshery#25507](https://github.com/meshery/meshery/pull/25507) feat(ui): add manual refresh to MeshSync resources table
 - [meshery/meshsync#691](https://github.com/meshery/meshsync/pull/691) [meshsync] Phase 1: label-based application grouping (tracking, #579)
 - [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix(ui): keep load-test stream alive until terminal completion event
 
