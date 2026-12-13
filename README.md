@@ -69,9 +69,15 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-18-2ea44f?style=flat-square&logo=github&logoColor=white" alt="18 merged PRs">
-  <img src="https://img.shields.io/badge/Orgs-kagent--dev%20%C2%B7%20Aditya2375%20%C2%B7%20meshery%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: kagent-dev, Aditya2375, meshery, meshery-extensions, layer5io">
+  <img src="https://img.shields.io/badge/Merged%20PRs-19-2ea44f?style=flat-square&logo=github&logoColor=white" alt="19 merged PRs">
+  <img src="https://img.shields.io/badge/Orgs-meshery%20%C2%B7%20kagent--dev%20%C2%B7%20Aditya2375%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery, kagent-dev, Aditya2375, meshery-extensions, layer5io">
 </p>
+
+**meshery/meshery**
+- [#25507](https://github.com/meshery/meshery/pull/25507) feat(ui): add MeshSync resource refresh
+- [#23822](https://github.com/meshery/meshery/pull/23822) Run load tests against every configured endpoint URL, not just the first one.
+- [#22967](https://github.com/meshery/meshery/pull/22967) Propagate database and marshal errors from `GetMesheryK8sContexts` instead of silently dropping them.
+- [#22737](https://github.com/meshery/meshery/pull/22737) Remove the unused `SetOverrideValues` from the GraphQL model.
 
 **kagent-dev/kagent**
 - [#3897](https://github.com/kagent-dev/kagent/pull/3897) feat(ui): queue messages during agent responses
@@ -92,11 +98,6 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#87](https://github.com/meshery-extensions/mesheryctl-axi/pull/87) Add `design evaluate`, `deploy` and `undeploy` commands.
 - [#85](https://github.com/meshery-extensions/mesheryctl-axi/pull/85) Add a `design import` command for design files.
 
-**meshery/meshery**
-- [#23822](https://github.com/meshery/meshery/pull/23822) Run load tests against every configured endpoint URL, not just the first one.
-- [#22967](https://github.com/meshery/meshery/pull/22967) Propagate database and marshal errors from `GetMesheryK8sContexts` instead of silently dropping them.
-- [#22737](https://github.com/meshery/meshery/pull/22737) Remove the unused `SetOverrideValues` from the GraphQL model.
-
 **layer5io/layer5**
 - [#8216](https://github.com/layer5io/layer5/pull/8216) Preserve logo colors and keep them visible in dark mode.
 
@@ -112,9 +113,8 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
-- [meshery/meshery#25507](https://github.com/meshery/meshery/pull/25507) feat(ui): add manual refresh to MeshSync resources table
 - [meshery/meshsync#691](https://github.com/meshery/meshsync/pull/691) [meshsync] Phase 1: label-based application grouping (tracking, #579)
-- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix(ui): keep load-test stream alive until terminal completion event
+- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix(performance): wait for load test completion before showing results
 
 <sub>Updated automatically every day from GitHub.</sub>
 <!-- OSS:END -->
