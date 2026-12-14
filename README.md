@@ -114,7 +114,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 **In review**
 - [meshery/meshsync#691](https://github.com/meshery/meshsync/pull/691) [meshsync] Phase 1: label-based application grouping (tracking, #579)
-- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix(performance): wait for load test completion before showing results
+- [meshery/meshery#25211](https://github.com/meshery/meshery/pull/25211) fix: report load-test completion reliably
 
 <sub>Updated automatically every day from GitHub.</sub>
 <!-- OSS:END -->
