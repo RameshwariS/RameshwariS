@@ -69,11 +69,12 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 
 <!-- OSS:START -->
 <p>
-  <img src="https://img.shields.io/badge/Merged%20PRs-20-2ea44f?style=flat-square&logo=github&logoColor=white" alt="20 merged PRs">
+  <img src="https://img.shields.io/badge/Merged%20PRs-21-2ea44f?style=flat-square&logo=github&logoColor=white" alt="21 merged PRs">
   <img src="https://img.shields.io/badge/Orgs-meshery%20%C2%B7%20kagent--dev%20%C2%B7%20Aditya2375%20%C2%B7%20meshery--extensions%20%C2%B7%20layer5io-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Organizations: meshery, kagent-dev, Aditya2375, meshery-extensions, layer5io">
 </p>
 
 **meshery/meshery**
+- [#27732](https://github.com/meshery/meshery/pull/27732) fix(server): preserve MeshSync connection capabilities
 - [#25211](https://github.com/meshery/meshery/pull/25211) fix: complete load test results and preserve chart labels
 - [#25507](https://github.com/meshery/meshery/pull/25507) feat(ui): add MeshSync resource refresh
 - [#23822](https://github.com/meshery/meshery/pull/23822) Run load tests against every configured endpoint URL, not just the first one.
@@ -114,6 +115,7 @@ I contribute to **[Meshery](https://github.com/meshery)** and **[Layer5](https:/
 - [#3102](https://github.com/meshery/meshery.io/pull/3102) Fix the homepage CTA alignment, hero title size and mobile text alignment.
 
 **In review**
+- [meshery/meshsync#885](https://github.com/meshery/meshsync/pull/885) [meshsync] Phase 1: Docker Discoverer (tracking, #582)
 - [meshery/meshery#26912](https://github.com/meshery/meshery/pull/26912) fix(server): serialize registry models using v1beta2 camelCase
 - [kagent-dev/kagent#4031](https://github.com/kagent-dev/kagent/pull/4031) feat(ui): allow disabling chat attachments
 - [meshery/meshsync#691](https://github.com/meshery/meshsync/pull/691) [meshsync] Phase 1: label-based application grouping (tracking, #579)
